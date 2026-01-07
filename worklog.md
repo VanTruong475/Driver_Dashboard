@@ -7,3 +7,4 @@
 - [2026-01-20T14:15:00] Nguyá»…n VÄƒn TrÆ°á»ng: Hoan thien trang Earnings va binding du lieu
 - [2026-01-24T10:45:00] Nguyá»…n VÄƒn TrÆ°á»ng: Toi uu logic cap nhat thu nhap khi hoan thanh don
 - [2026-01-03T10:00:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Thiet ke API lay danh sach don pending va don cua tai xe
+- [2026-01-07T09:45:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Cai dat nhan don tu choi don cap nhat trang thai don
