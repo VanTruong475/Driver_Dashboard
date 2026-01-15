@@ -9,3 +9,4 @@
 - [2026-01-03T10:00:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Thiet ke API lay danh sach don pending va don cua tai xe
 - [2026-01-07T09:45:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Cai dat nhan don tu choi don cap nhat trang thai don
 - [2026-01-11T13:30:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Xu ly giao dien Orders pending list my orders modals chi tiet
+- [2026-01-15T16:00:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Hoan thien tinh nang bao cao giao that bai tu driver
