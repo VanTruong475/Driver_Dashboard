@@ -3,3 +3,4 @@
 - [2026-01-05T10:30:00] Nguyá»…n VÄƒn TrÆ°á»ng: Cai dat API dashboard stats cho tai xe
 - [2026-01-08T11:00:00] Nguyá»…n VÄƒn TrÆ°á»ng: Hoan thien API chart-data 7 ngay gan nhat
 - [2026-01-12T09:30:00] Nguyá»…n VÄƒn TrÆ°á»ng: Ghep du lieu dashboard vao giao dien driver-dashboard
+- [2026-01-16T15:00:00] Nguyá»…n VÄƒn TrÆ°á»ng: Xay dung API thong ke thu nhap day/week/month
