@@ -12,3 +12,4 @@
 - [2026-01-15T16:00:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Hoan thien tinh nang bao cao giao that bai tu driver
 - [2026-01-18T09:15:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Xay dung API va UI lich su giao hang filter trang thai ngay
 - [2026-01-22T14:45:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Hoan thien trang Profile cap nhat thong tin va doi mat khau
+- [2026-01-26T11:00:00] DÆ°Æ¡ng Tháº¿ Kháº£i: Them upload avatar va trung tam ho tro vao ho so tai xe
